@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | LuxeHome | Luxury Home Décor</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <!-- Internal Styles -->
+  <style>
+    :root {
+      --gold: #c5a572;
+      --black: #1b1b1b;
+      --white: #ffffff;
+      --light-gray: #f5f5f5;
+      --font-title: 'Playfair Display', serif;
+      --font-body: 'Open Sans', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--black);
+      background-color: var(--white);
+    }
+
+    /* HEADER */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 4rem;
+      background-color: var(--white);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: var(--font-title);
+      font-size: 1.8rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--black);
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    /* MAIN CONTENT (placeholder) */
+    main {
+      padding: 6rem 3rem;
+      text-align: center;
+    }
+
+    main h1 {
+      font-family: var(--font-title);
+      color: var(--gold);
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    main p {
+      font-size: 1.1rem;
+      color: #555;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--black);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 4rem;
+    }
+
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem 2rem;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      main {
+        padding: 4rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="logo">LuxeHome</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT (Placeholder Section) -->
+  <main>
+    <h1>Contact Us</h1>
+    <p>Get in touch with our team for inquiries, consultations, or support.</p>
+  </main>
+
+  <!-- TemplateBeginEditable name="EditRegion1" -->
+
+  <section style="padding: 5rem 2rem; max-width: 900px; margin: auto;">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+      
+      <!-- Contact Info -->
+      <div>
+        <h2 style="font-family: var(--font-title); color: var(--gold); font-size: 2rem; margin-bottom: 2rem;">Get in Touch</h2>
+        
+        <div style="margin-bottom: 2rem;">
+          <h3 style="color: var(--black); font-weight: 600; margin-bottom: 0.5rem;">Address</h3>
+          <p style="color: #555; line-height: 1.6;">
+            123 Luxury Avenue<br>
+            New York, NY 10001<br>
+            United States
+          </p>
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+          <h3 style="color: var(--black); font-weight: 600; margin-bottom: 0.5rem;">Phone</h3>
+          <p style="color: #555;">
+            <a href="tel:+12125551234" style="color: var(--gold); text-decoration: none;">+1 (212) 555-1234</a>
+          </p>
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+          <h3 style="color: var(--black); font-weight: 600; margin-bottom: 0.5rem;">Email</h3>
+          <p style="color: #555;">
+            <a href="mailto:info@luxehome.com" style="color: var(--gold); text-decoration: none;">info@luxehome.com</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 style="color: var(--black); font-weight: 600; margin-bottom: 1rem;">Business Hours</h3>
+          <p style="color: #555; line-height: 1.8;">
+            Monday - Friday: 9:00 AM - 6:00 PM<br>
+            Saturday: 10:00 AM - 4:00 PM<br>
+            Sunday: Closed
+          </p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div>
+        <h2 style="font-family: var(--font-title); color: var(--gold); font-size: 2rem; margin-bottom: 2rem;">Send Message</h2>
+        <form style="display: flex; flex-direction: column; gap: 1rem;">
+          <div>
+            <label style="display: block; color: var(--black); font-weight: 500; margin-bottom: 0.5rem;">Name</label>
+            <input type="text" placeholder="Your Name" style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px; font-family: var(--font-body);">
+          </div>
+          
+          <div>
+            <label style="display: block; color: var(--black); font-weight: 500; margin-bottom: 0.5rem;">Email</label>
+            <input type="email" placeholder="your@email.com" style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px; font-family: var(--font-body);">
+          </div>
+          
+          <div>
+            <label style="display: block; color: var(--black); font-weight: 500; margin-bottom: 0.5rem;">Subject</label>
+            <input type="text" placeholder="Subject" style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px; font-family: var(--font-body);">
+          </div>
+          
+          <div>
+            <label style="display: block; color: var(--black); font-weight: 500; margin-bottom: 0.5rem;">Message</label>
+            <textarea placeholder="Your message..." rows="5" style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px; font-family: var(--font-body); resize: none;"></textarea>
+          </div>
+
+          <button type="submit" style="background-color: var(--gold); color: var(--white); padding: 0.8rem 2rem; border: none; border-radius: 4px; font-weight: 600; cursor: pointer; transition: background 0.3s;">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TemplateEndEditable -->
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 LuxeHome. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

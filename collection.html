@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collection | LuxeHome | Luxury Home Décor</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <!-- Internal Styles -->
+  <style>
+    :root {
+      --gold: #c5a572;
+      --black: #1b1b1b;
+      --white: #ffffff;
+      --light-gray: #f5f5f5;
+      --font-title: 'Playfair Display', serif;
+      --font-body: 'Open Sans', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--black);
+      background-color: var(--white);
+    }
+
+    /* HEADER */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 4rem;
+      background-color: var(--white);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: var(--font-title);
+      font-size: 1.8rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--black);
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    /* MAIN CONTENT (placeholder) */
+    main {
+      padding: 6rem 3rem;
+      text-align: center;
+    }
+
+    main h1 {
+      font-family: var(--font-title);
+      color: var(--gold);
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    main p {
+      font-size: 1.1rem;
+      color: #555;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--black);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 4rem;
+    }
+
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem 2rem;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      main {
+        padding: 4rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="logo">LuxeHome</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT (Placeholder Section) -->
+  <main>
+    <h1>Our Collection</h1>
+    <p>Explore our curated selection of premium luxury home décor pieces.</p>
+  </main>
+
+  <!-- TemplateBeginEditable name="EditRegion1" -->
+
+  <section style="padding: 3rem 2rem;">
+    <h2 style="font-family: var(--font-title); color: var(--gold); font-size: 2.2rem; text-align: center; margin-bottom: 3rem;">Featured Products</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; max-width: 1200px; margin: auto;">
+      
+      <div style="background: var(--white); border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <img src="https://picsum.photos/400/300?random=10" alt="Product 1" style="width: 100%; height: 250px; object-fit: cover;">
+        <div style="padding: 1.5rem;">
+          <h3 style="font-family: var(--font-title); color: var(--gold); margin-bottom: 0.5rem;">Marble Console Table</h3>
+          <p style="color: #555; font-size: 0.95rem; margin-bottom: 1rem;">Elegant marble top with brass accents</p>
+          <p style="color: var(--gold); font-weight: 600; font-size: 1.2rem;">$1,299</p>
+        </div>
+      </div>
+
+      <div style="background: var(--white); border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <img src="https://picsum.photos/400/300?random=11" alt="Product 2" style="width: 100%; height: 250px; object-fit: cover;">
+        <div style="padding: 1.5rem;">
+          <h3 style="font-family: var(--font-title); color: var(--gold); margin-bottom: 0.5rem;">Velvet Armchair</h3>
+          <p style="color: #555; font-size: 0.95rem; margin-bottom: 1rem;">Luxurious navy velvet with wooden legs</p>
+          <p style="color: var(--gold); font-weight: 600; font-size: 1.2rem;">$899</p>
+        </div>
+      </div>
+
+      <div style="background: var(--white); border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <img src="https://picsum.photos/400/300?random=12" alt="Product 3" style="width: 100%; height: 250px; object-fit: cover;">
+        <div style="padding: 1.5rem;">
+          <h3 style="font-family: var(--font-title); color: var(--gold); margin-bottom: 0.5rem;">Crystal Chandelier</h3>
+          <p style="color: #555; font-size: 0.95rem; margin-bottom: 1rem;">Hand-blown glass chandelier with LED lights</p>
+          <p style="color: var(--gold); font-weight: 600; font-size: 1.2rem;">$2,499</p>
+        </div>
+      </div>
+
+      <div style="background: var(--white); border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <img src="https://picsum.photos/400/300?random=13" alt="Product 4" style="width: 100%; height: 250px; object-fit: cover;">
+        <div style="padding: 1.5rem;">
+          <h3 style="font-family: var(--font-title); color: var(--gold); margin-bottom: 0.5rem;">Silk Area Rug</h3>
+          <p style="color: #555; font-size: 0.95rem; margin-bottom: 1rem;">Hand-knotted Persian-inspired design</p>
+          <p style="color: var(--gold); font-weight: 600; font-size: 1.2rem;">$1,599</p>
+        </div>
+      </div>
+
+      <div style="background: var(--white); border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <img src="https://picsum.photos/400/300?random=14" alt="Product 5" style="width: 100%; height: 250px; object-fit: cover;">
+        <div style="padding: 1.5rem;">
+          <h3 style="font-family: var(--font-title); color: var(--gold); margin-bottom: 0.5rem;">Ceramic Vase Set</h3>
+          <p style="color: #555; font-size: 0.95rem; margin-bottom: 1rem;">Set of three artisan-crafted vases</p>
+          <p style="color: var(--gold); font-weight: 600; font-size: 1.2rem;">$549</p>
+        </div>
+      </div>
+
+      <div style="background: var(--white); border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <img src="https://picsum.photos/400/300?random=15" alt="Product 6" style="width: 100%; height: 250px; object-fit: cover;">
+        <div style="padding: 1.5rem;">
+          <h3 style="font-family: var(--font-title); color: var(--gold); margin-bottom: 0.5rem;">Wall Art Frame</h3>
+          <p style="color: #555; font-size: 0.95rem; margin-bottom: 1rem;">Gold-leafed frame with abstract artwork</p>
+          <p style="color: var(--gold); font-weight: 600; font-size: 1.2rem;">$799</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TemplateEndEditable -->
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 LuxeHome. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
